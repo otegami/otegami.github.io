@@ -4,7 +4,7 @@ email: a.s.takuya@gmail.com
 description: >-
   Otegami が技術的に気になったテーマをまとめるブログ
 baseurl: ""
-url: "https://otegami.github.io/"
+url: "https://otegami.github.io"
 x_username: otegami_damakun
 github_username: otegami
 
